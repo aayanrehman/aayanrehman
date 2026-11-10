@@ -1,87 +1,86 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Aayan Ur Rehman. I build agent systems that run real client work." src="assets/banner-light.svg" width="100%">
+  <img alt="Aayan Rehman. Agentic AI growth systems. Co-founder, Waterfall Growth." src="assets/banner-light.svg" width="100%">
 </picture>
 
 <p>
-  <a href="https://aayanrehman.com"><img alt="aayanrehman.com" src="https://img.shields.io/badge/aayanrehman.com-f97316?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://aayanrehman.com"><img alt="aayanrehman.com" src="https://img.shields.io/badge/aayanrehman.com-014D5D?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
+  <a href="https://www.waterfallgrowth.com"><img alt="Waterfall Growth" src="https://img.shields.io/badge/Waterfall%20Growth-286675?style=for-the-badge"></a>
   <a href="https://www.linkedin.com/in/aayanurrehman/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.youtube.com/@aayanrehmanai"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-ff0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
   <a href="https://x.com/aayanrehmanai"><img alt="X" src="https://img.shields.io/badge/@aayanrehmanai-000000?style=for-the-badge&logo=x&logoColor=white"></a>
 </p>
 
-I build AI systems that do real work for real businesses. That means agent teams inside Claude Code, underwriting engines, and GTM pipelines. I run them on my own clients first.
+I'm an entrepreneur in the AI space and the co-founder of **[Waterfall Growth](https://www.waterfallgrowth.com)**. I build agentic AI growth systems: AI that brings in clients, follows up with every lead, and runs the work behind the scenes. Everything here started as something a real business needed.
 
-My rule for putting AI into decisions that matter: **the model drafts, code decides, and tests prove it.** Deterministic logic owns the outcome, the model explains it or makes one narrow, typed judgment, and every build ships with tests, evals and CI.
+My rule for AI in decisions that matter: **the model drafts, code decides, and tests prove it.**
 
-**Now**
-- 🏗️ **Founder, Waterfall Growth.** Growth systems for independent educational consultants: paid acquisition, funnels, CRM and agent-run ops, built in Claude Code.
-- 📈 **Sales Strategy Intern, Voya Financial.** Mapping and automating processes, and building agents for the retirement sales team.
-- 📊 **Incoming Business Intelligence & Analytics LDP Intern, Travelers.**
-- 🎓 Studying management information systems and business analytics. AINS (Associate in Insurance) · AWS Certified AI Practitioner.
+## What I do
 
-## Featured
+- **Agentic AI growth systems.** Agents that run growth end to end: market research, campaigns, follow-up and booking, with a person approving what matters.
+- **B2B AI implementation.** Map how a team really works, then replace the manual steps with AI inside the tools they already use. Previously built AI agents for the Sales Strategy team at Voya Financial.
+- **AI ads and lead gen.** AI ad research, creative from one shoot, and campaigns launched from code.
+- **Custom CRMs and automations.** Systems a business owns instead of rents.
+
+## Results
+
+| | |
+|---|---|
+| **$2,286 → 12 booked consults** | Waterfall Growth's system for one education consulting firm: $2,286 in Meta ads, 211 registrations, 93 live attendees, 12 booked consults. |
+| **721 ads for $4.36** | An AI pipeline scored 721 competitor ads and produced 26 on-brand ads, 2 reels and 28 hooks for one client, for $4.36 of compute. |
+| **38 ads from one shoot** | One recording session turned into 38 Meta ads, rendered from code, and a 33-ad webinar campaign built through the Meta API. |
+| **$0.00016 per audit** | [TrustLens](https://github.com/aayanrehman/trustlens) grades a service business's trust and AI-search visibility for a fraction of a cent per site. |
+| **46 tests, 93% coverage** | [UnderwriteIQ](https://github.com/aayanrehman/underwriteiq) re-underwrites a 5,000-risk book in 20 ms, with guardrailed Claude memos. |
+
+## Featured builds
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/aayanrehman/crew-hq"><img src="assets/crew-hq.png" alt="Crew HQ"></a>
 <h3><a href="https://github.com/aayanrehman/crew-hq">Crew HQ</a></h3>
-A team of five AI agents that lives inside Claude Code. ▶ any task in your <code>TASKS.md</code> files and it becomes a subagent run. The agents huddle in their own chat, report back, and tick the box themselves. Ships with a setup skill plus cost-cockpit, done-chime and seatbelt mods.
+The agent team I run my agency on: five AI agents inside Claude Code that work through <code>TASKS.md</code> files across client accounts, huddle in their own chat, report back and tick the box themselves. Ships with cost-cockpit, done-chime and seatbelt mods.
 <br><br>
-<code>TypeScript</code> <code>Claude Code mods</code> <code>subagents</code> <code>Haiku</code>
+<code>TypeScript</code> <code>Claude Code mods</code> <code>subagents</code>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/aayanrehman/underwriteiq"><img src="assets/underwriteiq.png" alt="UnderwriteIQ"></a>
-<h3><a href="https://github.com/aayanrehman/underwriteiq">UnderwriteIQ</a></h3>
-A commercial underwriting simulator. Versioned guideline rules, a rating worksheet and a numpy loss model run over a 5,000-risk synthetic book with hidden claims. A what-if simulator re-underwrites the book in 20 ms. Claude writes the memo and guardrails verify it. 46 tests, 93% coverage.
+<a href="https://github.com/aayanrehman/trustlens"><img src="assets/trustlens.png" alt="TrustLens"></a>
+<h3><a href="https://github.com/aayanrehman/trustlens">TrustLens</a> · <a href="https://trustlens-mauve.vercel.app">live</a></h3>
+Shows a service business why prospects trust its website or leave, and whether AI search can find it. Deterministic extraction plus four typed judgments from a calibrated model. A grade, five scores and a fix-it plan for about $0.00016 per site.
 <br><br>
-<code>Python</code> <code>FastAPI</code> <code>SQL</code> <code>numpy</code> <code>Claude API</code>
+<code>Next.js</code> <code>Convex</code> <code>TypeSafe Jev</code>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/aayanrehman/trustlens"><img src="assets/trustlens.png" alt="TrustLens"></a>
-<h3><a href="https://github.com/aayanrehman/trustlens">TrustLens</a> · <a href="https://trustlens-mauve.vercel.app">live</a></h3>
-A trust and AI-visibility auditor for service businesses. 90% of the audit is deterministic extraction; four typed judgments go to a calibrated model that never sees HTML. You get a grade, five scores and a fix-it plan, for about $0.00016 per site.
+<a href="https://github.com/aayanrehman/underwriteiq"><img src="assets/underwriteiq.png" alt="UnderwriteIQ"></a>
+<h3><a href="https://github.com/aayanrehman/underwriteiq">UnderwriteIQ</a></h3>
+AI for insurance underwriting: versioned guideline rules, a rating worksheet and a loss model over a 5,000-risk synthetic book. Re-underwrites the book in 20 ms. Claude writes the memo, guardrails verify it. 46 tests, 93% coverage.
 <br><br>
-<code>Next.js</code> <code>Convex</code> <code>TypeSafe Jev</code> <code>Vercel</code>
+<code>Python</code> <code>FastAPI</code> <code>SQL</code> <code>Claude API</code>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/aayanrehman/sketchy"><img src="assets/sketchy.png" alt="Sketchy"></a>
 <h3><a href="https://github.com/aayanrehman/sketchy">Sketchy</a> · <a href="https://sketchy-blue.vercel.app">play</a></h3>
-A party game for 2–8 players. Everyone recreates a target image with AI prompts, but one player sees a doctored copy. The AI judge scores the drafts, drops hints, and the table votes out the imposter.
+A realtime party game for 2–8 players built around AI image prompts, with an AI judge and an imposter who sees a doctored target.
 <br><br>
-<code>TypeScript</code> <code>Convex</code> <code>image generation</code> <code>realtime</code>
+<code>TypeScript</code> <code>Convex</code> <code>realtime</code>
 </td>
 </tr>
 </table>
 
-**More builds**
+**More builds:** [Presales Agent](https://github.com/aayanrehman/Presales-Agent) (RFPs into scope, RAID, staffing plan and a pitch deck) · [OpenClaw Agent](https://github.com/aayanrehman/openclaw-agent) (autonomous lead follow-up for real estate agents) · [CaseSprint AI](https://github.com/aayanrehman/casesprint-ai) (case-competition copilot)
 
-| | |
-|---|---|
-| [**CaseSprint AI**](https://github.com/aayanrehman/casesprint-ai) | Case-competition copilot: research plan, MECE issue tree, storyline and timed speaker scripts. Deterministic Python core with an agent layer on top. CI-tested. |
-| [**Presales Agent**](https://github.com/aayanrehman/Presales-Agent) | Turns RFPs, SOWs and discovery notes into scope, a RAID matrix, a QA and staffing plan, a Word brief and a pitch deck, using gated multi-agent prompts. |
-| [**OpenClaw Agent**](https://github.com/aayanrehman/openclaw-agent) | Autonomous lead follow-up for real estate agents over SMS and Instagram/Facebook DMs, with every action logged to a live dashboard. |
-| [**Evergreen lead gen**](https://github.com/aayanrehman/evergreen-lead-gen) | An ad research-to-launch workflow for a client: launch walkthrough page and media-buying guide. |
+## Work with me
 
-## Toolbox
+If you want AI that brings in clients or takes work off your team's plate, **[book a call](https://www.waterfallgrowth.com/book)**. I share every build on [LinkedIn](https://www.linkedin.com/in/aayanurrehman/) and [YouTube](https://www.youtube.com/@aayanrehmanai).
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Convex](https://img.shields.io/badge/Convex-EE342F?style=flat-square)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-191919?style=flat-square&logo=anthropic&logoColor=white)
 ![Claude API](https://img.shields.io/badge/Claude%20API-191919?style=flat-square&logo=anthropic&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Convex](https://img.shields.io/badge/Convex-EE342F?style=flat-square)
+![Meta Ads](https://img.shields.io/badge/Meta%20Ads-0866FF?style=flat-square&logo=meta&logoColor=white)
+![Power Platform](https://img.shields.io/badge/Power%20Platform-742774?style=flat-square&logo=powerapps&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-Agents and subagents · Claude Code mods and skills · evals and guardrails · RAG · deterministic rule engines · GTM systems
-
----
-
-<sub>Building in public on <a href="https://www.linkedin.com/in/aayanurrehman/">LinkedIn</a>. If something here is useful to you, I'd love to hear what you'd build with it.</sub>

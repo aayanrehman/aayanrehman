@@ -26,7 +26,7 @@ My rule for AI in decisions that matter: **the model drafts, code decides, and t
 
 | | |
 |---|---|
-| **$2,286 → 12 booked consults** | Waterfall Growth's system for one education consulting firm: $2,286 in Meta ads, 211 registrations, 93 live attendees, 12 booked consults. |
+| **$2,631 → 22 booked consults** | Waterfall Growth filled one parent workshop for an education consulting firm: $2,631 in Meta ads, 191 registrations, 82 live attendees. 13 booked the same night, and 22 had booked once the team followed up. |
 | **721 ads for $4.36** | An AI pipeline scored 721 competitor ads and produced 26 on-brand ads, 2 reels and 28 hooks for one client, for $4.36 of compute. |
 | **38 ads from one shoot** | One recording session turned into 38 Meta ads, rendered from code, and a 33-ad webinar campaign built through the Meta API. |
 | **$0.00016 per audit** | [TrustLens](https://github.com/aayanrehman/trustlens) grades a service business's trust and AI-search visibility for a fraction of a cent per site. |
@@ -69,7 +69,7 @@ A realtime party game for 2–8 players built around AI image prompts, with an A
 </tr>
 </table>
 
-**More builds:** [Presales Agent](https://github.com/aayanrehman/Presales-Agent) (RFPs into scope, RAID, staffing plan and a pitch deck) · [OpenClaw Agent](https://github.com/aayanrehman/openclaw-agent) (autonomous lead follow-up for real estate agents) · [CaseSprint AI](https://github.com/aayanrehman/casesprint-ai) (case-competition copilot)
+**More builds:** [CaseSprint AI](https://github.com/aayanrehman/casesprint-ai) (case-competition copilot) · [Real Photo Studio](https://github.com/aayanrehman/real-photo-studio) (a camera app that directs you) · [Presales Agent](https://github.com/aayanrehman/Presales-Agent) (RFPs into scope, RAID, staffing plan and a pitch deck) · [OpenClaw Agent](https://github.com/aayanrehman/openclaw-agent) (autonomous lead follow-up for real estate agents) · [All projects](https://aayanrehman.com/projects/)
 
 ## Work with me
 
